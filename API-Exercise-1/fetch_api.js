@@ -1,6 +1,6 @@
 // TODO: Store the API's base URL in a constant
 const BASE_URL =
-  "https://raw.githubusercontent.com/matthew-dean-brown/lifechoices_api/main/index.json";
+  `https://matthew-dean-brown.github.io/lifechoices_api/`;
 
 // TODO: Use fetch() with .then() to get all books and log them to the console
 fetch(BASE_URL)
